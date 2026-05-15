@@ -1,0 +1,44 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morris Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">MORRIS</div>
+
+        <ul>
+            <li><a href="#" onclick="showPage('home')">HOME</a></li>
+            <li><a href="#" onclick="showPage('resume')">RESUME</a></li>
+            <li><a href="#" onclick="showPage('projects')">PROJECTS</a></li>
+            <li><a href="#" onclick="showPage('contact')">CONTACT</a></li>
+        </ul>
+
+        <div class="icons">🔍</div>
+
+    </nav>
+
+    <div id="content">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Hello, I'm Morris.</h1>
+                <p>
+                    Engineering student passionate about robotics,
+                    coding, and creating innovative projects.
+                </p>
+
+                <a href="#" class="text-button" onclick="showPage('projects')">
+                    VIEW PROJECTS
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/400x500" alt="Profile">
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>   
+</body>
